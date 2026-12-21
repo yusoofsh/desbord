@@ -44,7 +44,7 @@
     "types-react": "19.0.0-rc.1",
     "types-react-dom": "19.0.0-rc.1",
     "typescript": "^5.7.3",
-    "wrangler": "^3.111.0"
+    "wrangler": "^4.173.1"
   },
   "packageManager": "bun@1.2.3"
 }
